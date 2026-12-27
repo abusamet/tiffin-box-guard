@@ -1,0 +1,5 @@
+subscriber_id,name,phone,area,route,days,slots,price_per_meal,start_date,end_date,opening_balance,status,pause_from,pause_to,diet
+S1,Rahim Uddin,01700000001,Mirpur,mirpur,"sun,mon,tue,wed,thu",lunch,150,2026-12-01,2027-01-31,0,active,,,none
+S2,Fatema Begum,01800000002,Dhanmondi,dhanmondi,"sat,sun,mon,tue,wed,thu",lunch,180,2026-12-01,2027-01-31,0,active,2026-12-24,2026-12-26,veg
+S3,Tanvir Hasan,01900000003,Uttara,uttara,"sun,mon,tue,wed,thu",lunch,140,2026-12-01,2026-12-30,0,active,,,none
+S4,Nadia Islam,01600000004,Banani,banani,"sun,mon,tue,wed,thu",lunch,200,2026-12-01,2027-01-15,0,active,,,no_beef

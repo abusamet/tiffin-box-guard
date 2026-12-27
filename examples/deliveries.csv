@@ -1,0 +1,17 @@
+date,subscriber_id,slot,meals,status,protein,charged,credit_given,notice_hours
+2026-12-21,S1,lunch,1,delivered,chicken,150,,
+2026-12-22,S1,lunch,1,delivered,fish,150,,
+2026-12-23,S1,lunch,1,delivered,egg,150,,
+2026-12-23,S1,lunch,1,delivered,egg,150,,
+2026-12-24,S1,lunch,1,missed,,0,0,
+2026-12-21,S2,lunch,1,delivered,vegetable,180,,
+2026-12-22,S2,lunch,1,delivered,vegetable,180,,
+2026-12-24,S2,lunch,1,delivered,chicken,180,,
+2026-12-21,S3,lunch,1,delivered,chicken,150,,
+2026-12-22,S3,lunch,1,delivered,chicken,150,,
+2026-12-23,S3,lunch,1,delivered,chicken,150,,
+2026-12-24,S3,lunch,1,delivered,chicken,150,,
+2026-12-21,S4,lunch,1,delivered,beef,200,,
+2026-12-22,S4,lunch,1,cancelled_by_customer,,,0,2
+2026-12-23,S4,lunch,1,delivered,chicken,200,,
+2026-12-23,S99,lunch,1,delivered,chicken,150,,

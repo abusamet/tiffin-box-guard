@@ -1,0 +1,5 @@
+date,subscriber_id,amount,method,trx_id
+2026-12-01,S1,2000,bkash,TRXAAA111
+2026-12-01,S2,3000,bkash,TRXBBB222
+2026-12-01,S3,300,nagad,TRXCCC333
+2026-12-02,S4,1000,bkash,TRXAAA111
