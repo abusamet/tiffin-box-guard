@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiffin-box-guard"
+version = "0.1.0"
+description = "Offline audit for Bangladeshi tiffin and office-lunch subscriptions: balances, pause leaks, missed-meal credits, late cancellations, diet mismatches and route load."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["bangladesh", "tiffin", "meal-subscription", "office-lunch", "audit", "small-business"]
+dependencies = []
+
+[project.scripts]
+tiffin-box-guard = "tiffin_box_guard.cli:main"
+
+[tool.setuptools]
+packages = ["tiffin_box_guard"]
